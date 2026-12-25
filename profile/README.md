@@ -10,7 +10,6 @@
   <em>Software for individual digital sovereignty.</em>
 </p>
 
-
 Autarké is an independent, open-source software project founded on the conviction that individuals should retain control over their digital lives.
 
 We develop tools designed to reduce dependence on intermediaries, preserve individual privacy, and allow people to own, manage and protect their digital assets.
@@ -26,9 +25,9 @@ We develop tools designed to reduce dependence on intermediaries, preserve indiv
 
 ## Projects
 
-**Autarké** — A self-custodial password manager designed around individual ownership, independent recovery and local-first architecture.
+**Kleis** — A self-custodial password manager designed around individual ownership, independent recovery and local-first architecture.
 
-Currently under development.
+Currently under development. Experimental software: use only fictitious data. Not authorized for use with real credentials.
 
 ## Soberanía digital
 
