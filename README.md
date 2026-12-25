@@ -1,15 +1,3 @@
-<p align="center">
-  <img src="../assets/autarke-avatar.png"
-       alt="Autarké Project"
-       width="160">
-</p>
-
-<h1 align="center">AUTARKÉ PROJECT</h1>
-
-<p align="center">
-  <em>Software for individual digital sovereignty.</em>
-</p>
-
 # AUTARKÉ PROJECT
 
 *Software for individual digital sovereignty.*
