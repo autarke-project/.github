@@ -9,9 +9,6 @@
 <p align="center">
   <em>Software for individual digital sovereignty.</em>
 </p>
-# AUTARKÉ PROJECT
-
-*Software for individual digital sovereignty.*
 
 Autarké is an independent, open-source software project founded on the conviction that individuals should retain control over their digital lives.
 
