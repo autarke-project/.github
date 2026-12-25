@@ -10,6 +10,7 @@
   <em>Software for individual digital sovereignty.</em>
 </p>
 
+
 Autarké is an independent, open-source software project founded on the conviction that individuals should retain control over their digital lives.
 
 We develop tools designed to reduce dependence on intermediaries, preserve individual privacy, and allow people to own, manage and protect their digital assets.
