@@ -10,9 +10,9 @@
   <em>Software for individual digital sovereignty.</em>
 </p>
 
-Autarké is an independent, open-source software project founded on the conviction that individuals should retain control over their digital lives.
+Autarké is an independent software ecosystem founded on the conviction that individuals should retain control over their digital lives.
 
-We develop tools designed to reduce dependence on intermediaries, preserve individual privacy, and allow people to own, manage and protect their digital assets.
+We develop tools for self-custody of credentials and Bitcoin, visibility into the computing environment, and independent recovery. Our goal is to reduce dependence on intermediaries, preserve individual privacy and strengthen personal autonomy through free, local-first and verifiable software.
 
 ## Principles
 
@@ -23,17 +23,27 @@ We develop tools designed to reduce dependence on intermediaries, preserve indiv
 - **Resilience.** Software should remain recoverable and maintainable over time.
 - **Freedom.** The ability to use software should not depend on the continued existence or permission of its creators.
 
-## Projects
+## Projects · Proyectos
 
-**Kleis** — A self-custodial password manager designed around individual ownership, independent recovery and local-first architecture.
+| Project | Purpose · Propósito | Development status · Estado |
+| --- | --- | --- |
+| [**Kleis**](https://autarkeproject.org/en/kleis/index.html) | Credential self-custody and independent recovery · Autocustodia de credenciales y recuperación independiente | Experimental macOS and iOS, M6.5; iOS 0.7.0 under development. Fictional data only · Solo datos ficticios. |
+| [**Cockroach**](https://autarkeproject.org/en/cockroach/index.html) | Bitcoin self-custody · Autocustodia de Bitcoin | Experimental desktop wallet, signet only · Sin fondos reales. |
+| [**HounDog**](https://autarkeproject.org/en/houndog/index.html) | Local system visibility and security monitoring · Visibilidad y monitorización de seguridad local | Experimental macOS monitor; alerts, no automatic blocking · Avisa, no bloquea automáticamente. |
 
-Currently under development. Experimental software: use only fictitious data. Not authorized for use with real credentials.
+**Development notice.** All three applications are under active development. None is a stable or independently audited release. The development repositories remain private at this stage.
+
+**Aviso de desarrollo.** Las tres aplicaciones se encuentran en desarrollo activo. Ninguna es una versión estable ni dispone de una auditoría independiente. Los repositorios de desarrollo permanecen privados en esta etapa.
+
+## Knowledge & Virgil
+
+[Knowledge](https://autarkeproject.org/en/knowledge/index.html) and [Virgil](https://autarkeproject.org/en/virgil/index.html) support the ecosystem with bilingual documentation, educational resources and guidance for digital sovereignty and independent recovery.
 
 ## Soberanía digital
 
-Autarké es un proyecto independiente de software libre que nace de la convicción de que cada individuo debe conservar el control sobre su vida digital.
+Autarké es un ecosistema independiente que nace de la convicción de que cada individuo debe conservar el control sobre su vida digital.
 
-Desarrollamos herramientas destinadas a reducir la dependencia de intermediarios, preservar la privacidad individual y proteger aquello que pertenece al usuario.
+Desarrollamos herramientas destinadas a reducir la dependencia de intermediarios, preservar la privacidad individual y proteger aquello que pertenece al usuario: sus credenciales, sus bitcoin y su entorno informático.
 
 Creemos que el software debe ampliar la autonomía de las personas, no sustituir una dependencia por otra.
 
@@ -45,3 +55,4 @@ Creemos que el software debe ampliar la autonomía de las personas, no sustituir
 ---
 
 *Built for independence. Designed to endure.*
+
