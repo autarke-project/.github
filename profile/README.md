@@ -26,10 +26,10 @@ We develop tools for self-custody of credentials and Bitcoin, visibility into th
 ## Projects · Proyectos
 
 | Project | Purpose · Propósito | Development status · Estado |
-| --- | --- | --- |
-| [**Kleis**](https://autarkeproject.org/en/kleis/index.html) | Credential self-custody and independent recovery · Autocustodia de credenciales y recuperación independiente | Experimental macOS and iOS, M6.5; iOS 0.7.0 under development. Fictional data only · Solo datos ficticios. |
-| [**Cockroach**](https://autarkeproject.org/en/cockroach/index.html) | Bitcoin self-custody · Autocustodia de Bitcoin | Experimental desktop wallet, signet only · Sin fondos reales. |
-| [**HounDog**](https://autarkeproject.org/en/houndog/index.html) | Local system visibility and security monitoring · Visibilidad y monitorización de seguridad local | Experimental macOS monitor; alerts, no automatic blocking · Avisa, no bloquea automáticamente. |
+| :---: | --- | --- |
+| <a href="https://autarkeproject.org/en/kleis/index.html"><img src="../assets/projects/kleis.svg" alt="" width="64" height="64"><br><strong>Kleis</strong></a> | Credential self-custody and independent recovery · Autocustodia de credenciales y recuperación independiente | Experimental macOS and iOS, M6.5; iOS 0.7.0 under development. Fictional data only · Solo datos ficticios. |
+| <a href="https://autarkeproject.org/en/cockroach/index.html"><img src="../assets/projects/cockroach.svg" alt="" width="64" height="64"><br><strong>Cockroach</strong></a> | Bitcoin self-custody · Autocustodia de Bitcoin | Experimental desktop wallet, signet only · Sin fondos reales. |
+| <a href="https://autarkeproject.org/en/houndog/index.html"><img src="../assets/projects/houndog.svg" alt="" width="64" height="64"><br><strong>HounDog</strong></a> | Local system visibility and security monitoring · Visibilidad y monitorización de seguridad local | Experimental macOS monitor; alerts, no automatic blocking · Avisa, no bloquea automáticamente. |
 
 **Development notice.** All three applications are under active development. None is a stable or independently audited release. The development repositories remain private at this stage.
 
